@@ -1,0 +1,18 @@
+body{
+    background-color:blue;
+}
+h1{
+    font-size: 90px
+}
+.dice{
+    text-align: center;
+    display: inline-block;
+}
+.karan{
+text-align: center;
+font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+color: bisque;
+}
+img{
+    margin: 15px;
+}
